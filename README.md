@@ -1,6 +1,6 @@
-# Shri-Shakti-Tiles-sanitary
-
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shri Shakti Tiles & Sanitary | Najafgarh, New Delhi</title>
